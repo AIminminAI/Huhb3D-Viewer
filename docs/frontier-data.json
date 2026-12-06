@@ -1,6 +1,17 @@
 {
-  "items": [],
-  "lastUpdate": "2026-12-05 10:29:38",
+  "items": [
+    {
+      "tag": "trending",
+      "tagLabel": "📈 开源",
+      "title": "[开源] applied-ai-ml-training-cse-students",
+      "desc": "⭐ 3 stars | A 4-day self-learning course on Applied AI and Machine Learning for CSE students: ML foundations, NLP, computer vision, LLMs, RAG and agents, building",
+      "link": "https://github.com/AIvirus/applied-ai-ml-training-cse-students",
+      "linkText": "🔗 GitHub →",
+      "date": "2026-11-21",
+      "type": "repo"
+    }
+  ],
+  "lastUpdate": "2026-12-06 10:11:56",
   "totalPapers": 0,
-  "totalRepos": 0
+  "totalRepos": 1
 }
